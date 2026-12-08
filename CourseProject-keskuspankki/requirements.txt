@@ -1,0 +1,4 @@
+asgiref==3.13.0
+Django==6.1.4
+django-axes==9.1.0
+sqlparse==0.6.1

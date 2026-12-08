@@ -20,7 +20,12 @@ def addView(request):
 
 @login_required
 def homePageView(request):
+	# Flawed code: Flaw A01
+	# accounts = Account.objects.all()
+
+	# Fix for flaw A01
 	owner = request.user.id
 	accounts = Account.objects.filter(owner=owner)
+
 	context = {'accounts': accounts}
 	return render(request, 'pages/index.html', context)
