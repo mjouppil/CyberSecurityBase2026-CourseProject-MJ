@@ -17,7 +17,7 @@ def log_logout_successful(sender, request, user, **kwargs):
     else:
         logger.info('logout_successful')
 
-
-@receiver(user_login_failed) # Fix for flaw A09
+# Fix for flaw A09
+@receiver(user_login_failed)
 def log_login_failed(sender, credentials, request, **kwargs):
     logger.warning("login_failed")

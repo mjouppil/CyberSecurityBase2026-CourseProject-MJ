@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
-        <title>Markku's Central Bank - Markun keskuspankki</title>
+        <title>Markku's Central Bank (Markun keskuspankki)</title>
     </head>
 
 
     <body>
-		<h1>Markku's Central Bank - Markun keskuspankki</h1>
+		<h1>Markku's Central Bank (Markun keskuspankki)</h1>
 
         <table>
 		<tr>
-		<th style="text-align:left">Username: <td>{{user.username}} 
+		<th style="text-align:left">Username (Käyttäjänimi): <td>{{user.username}}
 		</table>
 
 
         <form action='logout/' method="POST">
 			{% csrf_token %}
-            <input type="submit" value="Logout"/>
+            <input type="submit" value="Logout (Kirjaudu ulos)"/>
         </form>
 		
-        <h2>Your IBAN accounts</h2>
+        <h2>Your IBAN accounts (IBAN-tilisi)</h2>
 
 		<ul>
 		{% for a in accounts %}
@@ -31,13 +31,13 @@
 		</ul>
 
 
-        <h2>Create a new account</h2>
+        <h2>Create a new account (Luo uusi tili)</h2>
 
         <form action='add/' method="POST">
             {% csrf_token %}
 
 			<input type="text" name="iban"/><br/>
-            <input type="submit" value="Send"/>
+            <input type="submit" value="Create account (Luo tili)"/>
         </form>
     </body>
 

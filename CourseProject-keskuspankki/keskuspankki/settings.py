@@ -9,9 +9,10 @@ https://docs.djangoproject.com/en/6.1/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.1/ref/settings/
 """
-
+import os
 from pathlib import Path
 from datetime import timedelta
+
 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -22,12 +23,18 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-=1yc2%8q_ux+7-f1z)rl(5*oq7$^g1y+k5t(74g20s&pval67)'
+
+# Flawed code: Flaw A02
+#SECRET_KEY = 'django-insecure-=1yc2%8q_ux+7-f1z)rl(5*oq7$^g1y+k5t(74g20s&pval67)'
+SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY') # Fix for flaw A02
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
 
-ALLOWED_HOSTS = []
+# Flawed code: Flaw A05
+# DEBUG = True
+DEBUG = False # Fix for flaw A05
+
+ALLOWED_HOSTS = ['127.0.0.1']
 
 
 # Application definition
@@ -132,8 +139,8 @@ LOGIN_REDIRECT_URL = "/"
 
 # Fix for flaw A09
 LOGGING = {
-    "version": 1,  # the dictConfig format version
-    "disable_existing_loggers": False,  # retain the default loggers
+    "version": 1,
+    "disable_existing_loggers": False,
     "handlers": {
         "file": {
             "class": "logging.FileHandler",
