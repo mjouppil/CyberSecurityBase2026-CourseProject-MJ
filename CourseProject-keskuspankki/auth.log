@@ -3,3 +3,21 @@
 2026-12-09 06:11:40 INFO logout_successful for user_id=2
 2026-12-09 06:11:47 INFO login_successful for user_id=3
 2026-12-09 06:15:44 INFO logout_successful for user_id=3
+2026-12-09 18:46:58 WARNING login_failed
+2026-12-09 18:47:05 INFO login_successful for user_id=2
+2026-12-09 19:06:49 INFO logout_successful for user_id=2
+2026-12-09 19:06:57 INFO login_successful for user_id=3
+2026-12-09 19:08:35 INFO logout_successful for user_id=3
+2026-12-09 20:09:36 WARNING login_failed
+2026-12-09 20:09:45 INFO login_successful for user_id=2
+2026-12-09 20:15:22 INFO logout_successful for user_id=2
+2026-12-09 20:15:49 INFO login_successful for user_id=3
+2026-12-09 20:17:17 INFO logout_successful for user_id=3
+2026-12-09 20:17:21 INFO login_successful for user_id=2
+2026-12-09 20:19:48 INFO login_successful for user_id=2
+2026-12-09 20:23:26 INFO logout_successful for user_id=2
+2026-12-09 20:23:35 INFO login_successful for user_id=2
+2026-12-09 23:09:45 INFO logout_successful for user_id=2
+2026-12-09 23:09:52 INFO login_successful for user_id=3
+2026-12-09 23:12:00 INFO logout_successful for user_id=3
+2026-12-09 23:12:05 INFO login_successful for user_id=2
