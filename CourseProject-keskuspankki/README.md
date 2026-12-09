@@ -16,6 +16,6 @@ python manage.py runserver
 
 4. Login with demo-account. Following two are provided:
 ```
-Username: Esko, Password: metsältä
-Username: Veikko, Password: laitumelta
+Username: Esko      Password: metsältä
+Username: Veikko    Password: laitumelta
 ```
