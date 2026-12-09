@@ -17,21 +17,32 @@
             <input type="submit" value="Logout (Kirjaudu ulos)"/>
         </form>
 		
-        <h2>Your IBAN accounts (IBAN-tilisi)</h2>
+        <h2>Your payment reference numbers (Viitenumerosi)</h2>
 
 		<ul>
-            {% for a in accounts %}
-                <li>{{a.iban}}
+            {% for ref in reference_numbers %}
+                <li>{{ref.reference_number}}
                 </li>
             {% endfor %}
 		</ul>
 
-        <h2>Create a new account (Luo uusi tili)</h2>
+        {% if reference_numbers %}
+            <p>With these you can go and make others pay in a real bank.</p>
+        {% else %}
+            <p>Nothing to show.</p>
+        {% endif %}
+
+        <h2>Create a new payment reference number (Luo uusi viitenumero)</h2>
 
         <form action='add/' method="POST">
             {% csrf_token %}
-			<input type="text" name="iban"/><br/>
-            <input type="submit" value="Create account (Luo tili)"/>
+			<input type="text"
+                   name="ref_input"
+                   inputmode="numeric"
+                   maxlength="19"
+                   pattern="[0-9]*[1-9][0-9]*"
+                   required/><br/>
+            <input type="submit" value="Create reference number (Luo viitenumero)"/>
         </form>
     </body>
 </html>
