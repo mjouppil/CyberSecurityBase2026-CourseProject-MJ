@@ -145,10 +145,12 @@ LOGGING = {
         "file": {
             "class": "logging.FileHandler",
             "filename": BASE_DIR / "auth.log",
+            "formatter": "auth",
         },
         "console": {
             "class": "logging.StreamHandler",
             "level": "INFO",
+            "formatter": "auth",
         },
     },
     "loggers": {
@@ -156,6 +158,12 @@ LOGGING = {
             "level": "INFO",
             "handlers": ["file", "console"],
             "propagate": False,
+        },
+    },
+    "formatters": {
+        "auth": {
+            "format": "%(asctime)s %(levelname)s %(message)s",
+            "datefmt": "%Y-%m-%d %H:%M:%S",
         },
     },
 }

@@ -1,14 +1,24 @@
-<h2>Identification (Tunnistautuminen)</h2>
-<form method="post">
-    {% csrf_token %}
-    <p>{{ form.non_field_errors }}</p>
-    <p>
-        <label for="{{ form.username.id_for_label }}" style="display: inline-block; width: 12rem;">
-            Username (Käyttäjätunnus)</label>
-        {{ form.username }}{{ form.username.errors }}<br>
-        <label for="{{ form.password.id_for_label }}" style="display: inline-block; width: 12rem;">
-            Password (Salasana)</label>
-        {{ form.password }}{{ form.password.errors }}<br>
-    </p>
-    <button type="submit">Login (Kirjaudu sisään)</button>
-</form>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Markku's Central Bank (Markun keskuspankki)</title>
+    </head>
+
+    <body>
+        <h1>Markku's Central Bank (Markun keskuspankki)</h1>
+        <h2>Identification (Tunnistautuminen)</h2>
+        <form method="post">
+            {% csrf_token %}
+            <p>{{ form.non_field_errors }}</p>
+            <p>
+                <label for="{{ form.username.id_for_label }}" style="display: inline-block; width: 12rem;">
+                    Username (Käyttäjätunnus)</label>
+                {{ form.username }}{{ form.username.errors }}<br>
+                <label for="{{ form.password.id_for_label }}" style="display: inline-block; width: 12rem;">
+                    Password (Salasana)</label>
+                {{ form.password }}{{ form.password.errors }}<br>
+            </p>
+            <button type="submit">Login (Kirjaudu sisään)</button>
+        </form>
+    </body>
+</html>
