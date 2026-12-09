@@ -19,3 +19,12 @@ python manage.py runserver
 Username: Esko      Password: metsältä
 Username: Veikko    Password: laitumelta
 ```
+
+### Installation- and login-instructions:
+
+Files uploaded intentionally to git for easier testing:
+```
+.env
+auth.log
+db.sqlite3
+```
