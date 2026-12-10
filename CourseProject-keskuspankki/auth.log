@@ -21,3 +21,52 @@
 2026-12-09 23:09:52 INFO login_successful for user_id=3
 2026-12-09 23:12:00 INFO logout_successful for user_id=3
 2026-12-09 23:12:05 INFO login_successful for user_id=2
+2026-12-09 23:16:57 INFO logout_successful for user_id=2
+2026-12-09 23:17:54 INFO login_successful for user_id=2
+2026-12-09 23:17:59 INFO logout_successful for user_id=2
+2026-12-09 23:18:23 INFO login_successful for user_id=3
+2026-12-09 23:23:12 INFO logout_successful for user_id=3
+2026-12-09 23:23:17 INFO login_successful for user_id=2
+2026-12-09 23:28:23 INFO logout_successful for user_id=2
+2026-12-09 23:28:28 INFO login_successful for user_id=3
+2026-12-09 23:34:36 INFO logout_successful for user_id=3
+2026-12-09 23:34:46 WARNING login_failed
+2026-12-09 23:35:08 WARNING login_failed
+2026-12-09 23:35:40 WARNING login_failed
+2026-12-09 23:42:24 WARNING login_failed
+2026-12-09 23:42:37 INFO login_successful for user_id=3
+2026-12-09 23:42:40 INFO logout_successful for user_id=3
+2026-12-09 23:53:29 WARNING login_failed
+2026-12-09 23:53:46 WARNING login_failed
+2026-12-09 23:53:51 WARNING login_failed
+2026-12-09 23:53:55 WARNING login_failed
+2026-12-09 23:53:59 WARNING login_failed
+2026-12-09 23:54:03 WARNING login_failed
+2026-12-09 23:54:07 WARNING login_failed
+2026-12-09 23:54:13 WARNING login_failed
+2026-12-09 23:54:16 WARNING login_failed
+2026-12-09 23:54:18 WARNING login_failed
+2026-12-09 23:54:19 WARNING login_failed
+2026-12-09 23:54:21 WARNING login_failed
+2026-12-09 23:54:23 WARNING login_failed
+2026-12-09 23:57:28 WARNING login_failed
+2026-12-09 23:57:32 WARNING login_failed
+2026-12-09 23:57:34 WARNING login_failed
+2026-12-09 23:58:14 WARNING login_failed
+2026-12-09 23:58:31 WARNING login_failed
+2026-12-10 00:00:18 WARNING login_failed
+2026-12-10 00:00:29 INFO login_successful for user_id=3
+2026-12-10 00:01:01 INFO logout_successful for user_id=3
+2026-12-10 00:01:11 WARNING login_failed
+2026-12-10 00:01:13 WARNING login_failed
+2026-12-10 00:01:28 WARNING login_failed
+2026-12-10 00:01:41 WARNING login_failed
+2026-12-10 00:44:36 INFO login_successful for user_id=2
+2026-12-10 00:44:55 INFO logout_successful for user_id=2
+2026-12-10 00:45:06 INFO login_successful for user_id=2
+2026-12-10 00:46:11 INFO logout_successful for user_id=2
+2026-12-10 01:09:36 INFO login_successful for user_id=3
+2026-12-10 01:10:12 INFO logout_successful for user_id=3
+2026-12-10 01:10:17 INFO login_successful for user_id=2
+2026-12-10 01:10:22 INFO logout_successful for user_id=2
+2026-12-10 01:10:27 WARNING login_failed
