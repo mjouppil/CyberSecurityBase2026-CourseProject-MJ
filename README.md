@@ -20,11 +20,12 @@ Username: Esko      Password: metsältä
 Username: Veikko    Password: laitumelta
 ```
 
-### Installation- and login-instructions:
+### Extra files in Github-repository:
 
-Files uploaded intentionally to git for easier testing:
+Files uploaded intentionally to git:
 ```
 .env
 auth.log
 db.sqlite3
 ```
+These should not really exist in GitHub-repository for security reasons, but for this course project I have included them nevertheless, as they allow easier testing of the application.
