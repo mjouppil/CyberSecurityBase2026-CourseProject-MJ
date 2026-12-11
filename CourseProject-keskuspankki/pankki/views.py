@@ -33,11 +33,11 @@ def addView(request):
 @login_required
 def homePageView(request):
 	# Flawed code: Flaw A01
-	# reference_numbers = PaymentReferenceNumber.objects.all()
+	reference_numbers = PaymentReferenceNumber.objects.all()
 
 	# Fix for flaw A01
-	owner = request.user.id
-	reference_numbers = PaymentReferenceNumber.objects.filter(owner=owner)
+	#owner = request.user.id
+	#reference_numbers = PaymentReferenceNumber.objects.filter(owner=owner)
 
 	context = {'reference_numbers': reference_numbers}
 	return render(request, 'pages/index.html', context)

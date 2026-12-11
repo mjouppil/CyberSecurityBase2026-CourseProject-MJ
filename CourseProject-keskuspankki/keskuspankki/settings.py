@@ -25,14 +25,16 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SECURITY WARNING: keep the secret key used in production secret!
 
 # Flawed code: Flaw A02
-# SECRET_KEY = 'django-insecure-=1yc2%8q_ux+7-f1z)rl(5*oq7$^g1y+k5t(74g20s&pval67)'
-SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY') # Fix for flaw A02
+SECRET_KEY = 'django-insecure-=1yc2%8q_ux+7-f1z)rl(5*oq7$^g1y+k5t(74g20s&pval67)'
+# Fix for flaw A02
+#SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 
 # Flawed code: Flaw A05
-# DEBUG = True
-DEBUG = False # Fix for flaw A05
+DEBUG = True
+# Fix for flaw A05
+#DEBUG = False
 
 ALLOWED_HOSTS = ['127.0.0.1']
 
@@ -47,7 +49,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'pankki.apps.PankkiConfig',
-    'axes' # Fix for flaw A07
+    #'axes' # Fix for flaw A07
 ]
 
 MIDDLEWARE = [
@@ -58,16 +60,16 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-    "axes.middleware.AxesMiddleware", # Fix for flaw A07
+    #"axes.middleware.AxesMiddleware", # Fix for flaw A07
 ]
 
 # Fix for flaw A07
-AUTHENTICATION_BACKENDS = [
-    "axes.backends.AxesStandaloneBackend",
-    "django.contrib.auth.backends.ModelBackend",
-]
+#AUTHENTICATION_BACKENDS = [
+#    "axes.backends.AxesStandaloneBackend",
+#    "django.contrib.auth.backends.ModelBackend",
+#]
 
-AXES_COOLOFF_TIME = timedelta(minutes=1) # Fix for flaw A07
+#AXES_COOLOFF_TIME = timedelta(minutes=1) # Fix for flaw A07
 
 ROOT_URLCONF = 'keskuspankki.urls'
 

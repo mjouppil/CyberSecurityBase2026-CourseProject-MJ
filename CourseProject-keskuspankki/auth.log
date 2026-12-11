@@ -70,3 +70,9 @@
 2026-12-10 01:10:17 INFO login_successful for user_id=2
 2026-12-10 01:10:22 INFO logout_successful for user_id=2
 2026-12-10 01:10:27 WARNING login_failed
+2026-12-10 01:33:06 INFO login_successful for user_id=3
+2026-12-10 01:33:22 INFO logout_successful for user_id=3
+2026-12-11 02:48:15 INFO login_successful for user_id=2
+2026-12-11 02:48:19 INFO logout_successful for user_id=2
+2026-12-11 02:48:26 INFO login_successful for user_id=3
+2026-12-11 02:48:27 INFO logout_successful for user_id=3
